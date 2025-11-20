@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Visualizations</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 500px;
+            width: 100%;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        
+        .button-grid {
+            display: grid;
+            gap: 15px;
+        }
+        
+        .viz-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 20px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: block;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .viz-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+        
+        .viz-button:active {
+            transform: translateY(-1px);
+        }
+        
+        .network-number {
+            display: block;
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        
+        .network-label {
+            font-size: 13px;
+            opacity: 0.9;
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            .viz-button {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Network Visualizations</h1>
+        <p class="subtitle">Select a network to view</p>
+        
+        <div class="button-grid">
+            <a href="combined_network77.html" class="viz-button">
+                <span class="network-number">Network 77</span>
+                <span class="network-label">View Visualization</span>
+            </a>
+            
+            <a href="combined_network120.html" class="viz-button">
+                <span class="network-number">Network 120</span>
+                <span class="network-label">View Visualization</span>
+            </a>
+            
+            <a href="combined_network217.html" class="viz-button">
+                <span class="network-number">Network 217</span>
+                <span class="network-label">View Visualization</span>
+            </a>
+            
+            <a href="combined_network220.html" class="viz-button">
+                <span class="network-number">Network 220</span>
+                <span class="network-label">View Visualization</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
